@@ -1,0 +1,120 @@
+/* PopUp Div */
+#popUpDiv{
+    border-radius: 10px 10px 10px 10px;
+    background-color: white;
+   
+    height: 170px;
+    /* width: 337px; */
+    width: 500px;
+    /* box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.479); */
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+   
+}
+
+#popUpDivHeader{
+    background-color: rgb(0, 0, 139);
+    height: 24px;
+    /* width: 337px; */
+       width: 500px;
+    position: absolute;
+    border-radius: 10px 10px 0px 0px;
+    
+    
+    
+
+}
+    #popUpHeaderPara{
+        position: relative;
+        margin-top: 2px;
+        text-align: center;
+        color: white;
+        font-size: 13px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        
+        padding: 0px;
+    }
+
+#okbtnPopUp{
+    height: 35px;
+    /* width: 168.5px; */
+    width: 250px;
+    background-color: white;
+    text-align: center;
+    color: darkblue;
+    font-weight: bold;
+    font-size: 14px;
+    float: left;
+    border: 1px solid lightgrey;
+    position: relative;
+    right:    0px;
+    bottom:   -135px;
+    border-radius: 0px 0px 0px 10px;
+    cursor: pointer;
+}
+#cancelbtnPopUp{
+    height: 35px;
+    /* width: 168.5px; */
+    width: 250px;
+    background-color: white;
+    text-align: center;
+    color: darkblue;
+    font-size: 14px;
+    float: right;
+    border: 1px solid lightgrey;
+    position: relative;
+    right:    0px;
+    bottom:   -135px;
+    border-radius: 0px 0px 10px 0px;
+    cursor: pointer;
+}
+
+#popUpMsg{
+    position: relative;
+    text-align: center;
+    top: 5px;
+    left: 10px;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+}
+#popUpImg{
+    position: relative;
+    top: 30px;
+    left: 22px;
+    height: 23px;
+    width: 26px;
+}
+
+/* Back Div */
+
+#backdivAN{
+    border: 1px solid darkblue;
+    height: 500px;
+    width: 500px;
+}
+
+
+
+
+/*  */
+/*  */
+#search{
+    position: absolute;
+    left: 500px;
+    border: 1px solid red;
+    height: 20px;
+    width: 200px
+}
+#searchdiv{
+    float: right;
+}
+#searchbar{
+    width: 0px;
+    height: 20px;
+    border: 1px solid rgb(0, 255, 76);
+    transition: width 0.5s, height 4s;
+    float: right
+}
+#seayrchbtn{
+    visibility: hidden;
+}
